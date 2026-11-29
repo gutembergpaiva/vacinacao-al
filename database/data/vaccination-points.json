@@ -1,0 +1,65 @@
+[
+  {
+    "source_key": "maceio-jose-tenorio",
+    "city_id": 1,
+    "name": "UBS José Tenório",
+    "address": "Conjunto José Tenório, s/n, Serraria",
+    "source_url": "https://vacina.maceio.al.gov.br/",
+    "phone": "(82) 3312-5533",
+    "phone_label": null
+  },
+  {
+    "source_key": "maceio-aliomar-lins",
+    "city_id": 1,
+    "name": "UBS Aliomar Lins",
+    "address": "Av. Corredor de Transporte Moacir Andrade, s/n, Conjunto Bela Vista",
+    "source_url": "https://vacina.maceio.al.gov.br/",
+    "phone": "(82) 3312-5549",
+    "phone_label": null
+  },
+  {
+    "source_key": "maceio-tereza-barbosa",
+    "city_id": 1,
+    "name": "UBS Tereza Barbosa",
+    "address": "Rua L, 30, Conjunto Eustáquio Gomes, Cidade Universitária",
+    "source_url": "https://vacina.maceio.al.gov.br/",
+    "phone": "(82) 3312-5561",
+    "phone_label": null
+  },
+  {
+    "source_key": "maceio-joao-paulo-ii",
+    "city_id": 1,
+    "name": "US João Paulo II",
+    "address": "Rua Manoel Viana de Oliveira, s/n, Jacintinho",
+    "source_url": "https://vacina.maceio.al.gov.br/",
+    "phone": "(82) 3312-5534",
+    "phone_label": null
+  },
+  {
+    "source_key": "arapiraca-4-centro",
+    "city_id": 2,
+    "name": "4º Centro de Saúde",
+    "address": "Rua Nossa Senhora da Salete, 1003, Itapuã",
+    "source_url": "https://web.arapiraca.al.gov.br/wp-content/uploads/2024/02/covid_biSemana05.pdf",
+    "phone": "0800-282-3331",
+    "phone_label": "Ouvidoria municipal do SUS"
+  },
+  {
+    "source_key": "arapiraca-pau-darco",
+    "city_id": 2,
+    "name": "UBS Pau D'Arco",
+    "address": "Povoado Pau D’Arco, s/n, Pau D’Arco",
+    "source_url": "https://web.arapiraca.al.gov.br/wp-content/uploads/2024/02/covid_biSemana05.pdf",
+    "phone": "0800-282-3331",
+    "phone_label": "Ouvidoria municipal do SUS"
+  },
+  {
+    "source_key": "palmeira-joao-soares-pinto",
+    "city_id": 67,
+    "name": "UBS Integrada João Soares Pinto",
+    "address": "Próximo ao Lago do Goiti, Palmeira dos Índios",
+    "source_url": "https://palmeiradosindios.al.gov.br/quarta-feira-historica-prefeitura-inaugura-ubs-integrada-joao-soares-pinto-para-atender-cerca-de-10-mil-pessoas/",
+    "phone": "(82) 99609-1998",
+    "phone_label": "Central Municipal de Marcações (WhatsApp)"
+  }
+]

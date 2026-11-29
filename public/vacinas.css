@@ -1,0 +1,64 @@
+:root {
+    font-family: system-ui, sans-serif;
+    color: #17352f;
+    background: #f3f7f4;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 1080px; margin: auto; padding: 2rem 1rem; }
+header {
+    background: #124a3d;
+    color: white;
+    padding: clamp(1.25rem, 5vw, 3rem);
+    border-radius: 1.25rem;
+    margin-bottom: 1.25rem;
+}
+h1 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.05; }
+h1, h2 { margin: 0 0 0.75rem; }
+header p { margin-bottom: 0; }
+.layout { display: grid; grid-template-columns: 1.3fr 1fr; gap: 1.25rem; align-items: start; }
+section { background: white; border: 1px solid #cadcd3; border-radius: 1rem; padding: 1.25rem; }
+label { display: block; font-weight: 650; margin: 0.85rem 0 0.3rem; }
+input, select, textarea, button {
+    font: inherit;
+    padding: 0.65rem 0.75rem;
+    border: 1px solid #729488;
+    border-radius: 0.5rem;
+}
+input, select, textarea { width: 100%; background: white; color: inherit; }
+button {
+    margin-top: 1rem;
+    color: white;
+    background: #146451;
+    border-color: #146451;
+    cursor: pointer;
+}
+button:disabled { opacity: 0.65; cursor: default; }
+:focus-visible { outline: 3px solid #1b7661; outline-offset: 3px; }
+ul { padding: 0; list-style: none; }
+li { border-top: 1px solid #cadcd3; padding: 0.75rem 0; }
+li p { margin: 0.2rem 0; }
+a { color: #145e4d; }
+[data-error="true"] { color: #a22e27; }
+footer { margin-top: 1.5rem; color: #416256; font-size: 0.9rem; }
+@media (max-width: 700px) { .layout { grid-template-columns: 1fr; } }
+textarea { resize: vertical; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+button.secondary { color: #145e4d; background: white; }
+.city-management { margin-top: 1.25rem; }
+button.danger { color: white; background: #b42318; border-color: #b42318; }
+
+.with-icon { display: flex; align-items: center; gap: 0.45em; }
+.icon { width: 1em; height: 1em; flex: 0 0 auto; }
+.tabs { display: flex; gap: 0.5rem; margin-bottom: 1.25rem; }
+.tabs button {
+    flex: 1;
+    margin-top: 0;
+    font-weight: 650;
+    color: #145e4d;
+    background: #eef5f0;
+}
+.tabs button[aria-selected="true"] {
+    color: white;
+    background: #146451;
+}
