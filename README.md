@@ -10,6 +10,7 @@ Com PHP 8.2 ou superior, `pdo_sqlite` e Composer instalados, abra a pasta `vacin
 composer install
 Copy-Item .env.example .env
 php artisan key:generate
+if (-not (Test-Path .\database\database.sqlite)) { New-Item -ItemType File .\database\database.sqlite }
 php artisan migrate --seed
 php -S 127.0.0.1:54321 -t public
 ```
